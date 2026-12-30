@@ -1,1 +1,1 @@
-# SENG465_AI4GameProg_2026F
+These are folders containing student game projects from the SENG465 "AI for Game Programming" course, offered at the Çankaya University Department of Software Engineering during the Fall 2026 semester.
