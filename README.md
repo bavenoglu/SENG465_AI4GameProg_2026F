@@ -1,1 +1,1 @@
-These are folders containing student game projects from the SENG465 "AI for Game Programming" course, offered at the Çankaya University Department of Software Engineering during the Fall 2026 semester.
+These are folders containing student game projects from the SENG465 "AI for Game Programming" course, offered at the Çankaya University Department of Software Engineering during the Fall 2026 semester. All projects use at least one AI algorithms such as Depth-first search, Breadth-first search, A*, CSP, Minimax, Alpha-Beta Search etc.
